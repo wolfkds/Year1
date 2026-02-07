@@ -1,0 +1,55 @@
+Crypto List:
+Bitcoin 29803.42
+Ethereum 1889.55
+Tether 1.00
+XRP 0.779
+BNB 241.64
+USD Coin 1.00
+Cardano 0.316
+Solana 25.23
+Dogecoin 0.0699
+TRON 0.08037
+Polygon 0.7627
+Litecoin 91.95
+Polkadot 5.25
+Toncoin 1.40
+Avalanche 13.77
+Bitcoin Cash 241.95
+Dai 1.00
+Shiba Inu 0.000007665
+Stellar 0.1632
+Chainlink 8.15
+Binance USD 1.00
+UNUS SED LEO 4.05
+Uniswap 5.89
+Cosmos 9.27
+Monero 165.05
+TrueUSD 1.00
+Ethereum Classic 18.60
+OKB 42.81
+Cryptonex 21.97
+Filecoin 4.37
+Hedera 0.05593
+Lido DAO Token 2.04
+Internet Computer 4.02
+Arbitrum 1.25
+Aptos 7.38
+Cronos 0.05907
+NEAR Protocol 1.51
+VeChain 0.01896
+Quant 101.79
+BitDAO 0.5956
+The Graph 0.1163
+Aave 72.00
+Optimism 1.53
+Frax 0.9986
+Maker 1017.40
+Algorand 0.1134
+MultiversX 33.75
+Stacks 0.6248
+Wrapped EOS 0.7732
+The Sandbox 0.4376
+Golden Token 0.007667 
+Silver Token 0.07067 
+
+Products List:

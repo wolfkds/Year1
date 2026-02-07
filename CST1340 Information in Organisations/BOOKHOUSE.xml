@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bookhouse>
+    <book category="Mystery Section">
+        <title lang="en">The Thursday Murder</title>
+        <author>Richard Osman</author>
+        <price>Rs 600</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">The Silent Patient</title>
+        <author>Alex Michealdes</author>
+        <price>Rs 700</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">The Girl with the Dragon Tattoo</title>
+        <author>Stieg Larson</author>
+        <price>Rs 600</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">One of Us Is Lying</title>
+        <author>Karen M. McMamus</author>
+        <price>Rs 500</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">A Good Girl's Guide to Murder</title>
+        <author>Holly Jackson</author>
+        <price>Rs 300</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">In Cold Blood</title>
+        <author>Truman Capote</author>
+        <price>Rs 700</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">Wrong Place Wrong Time</title>
+        <author>Gillian McAllister</author>
+        <price>Rs 300</price>
+    </book>
+    <book category="Mystery Section">
+        <title lang="en">The Man Who Died Twice</title>
+        <author>Richard Osman</author>
+        <price>Rs 300</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">The Proposal by Jasmine</title>
+        <author>Guillory</author>
+        <price>Rs 460</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">The Hating Game</title>
+        <author>Sally Thorne</author>
+        <price>Rs 400</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">The Kiss Quotient</title>
+        <author>Helen Hoang</author>
+        <price>Rs 350</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">Eleanor & Park</title>
+        <author>Rainbow Rowell</author>
+        <price>Rs 500</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">Beautiful World, Where Are You</title>
+        <author>Sally Rooney</author>
+        <price>Rs 700</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">Honey Girl</title>
+        <author>Morgan Rogers</author>
+        <price>Rs 500</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">The Neighbor Favor</title>
+        <author>Kristina Forest</author>
+        <price>Rs 700</price>
+    </book>
+    <book category="Romance Section">
+        <title lang="en">The Love Hypothesis</title>
+        <author>Ali Hazelwood</author>
+        <price>Rs 460</price>
+    </book>
+</bookhouse>

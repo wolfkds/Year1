@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net" modified="2023-07-20T20:22:57.046Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36" etag="8TKCa9pHP0mHDTk_jNiG" version="21.6.5" type="onedrive">
+  <diagram name="Page-1" id="riRHfnWFAVEjyBuJQwGE">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4mdQGhBRkxvWKjuXMDqh-6" value="Server" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-473" y="260" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4mdQGhBRkxvWKjuXMDqh-10" value="Status message" style="html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="-650" y="240" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-11" value="Client" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-770" y="260" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="NaUyRQExV9r3qYRdrecA-11" target="NaUyRQExV9r3qYRdrecA-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="NaUyRQExV9r3qYRdrecA-20" target="NaUyRQExV9r3qYRdrecA-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-20" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.layered_rect;dx=10;outlineConnect=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="-493" y="190" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-22" value="" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" vertex="1" parent="1">
+          <mxGeometry x="-800" y="190" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="NaUyRQExV9r3qYRdrecA-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-380" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-28" value="" style="shape=datastore;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-220" y="190" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-31" value="Database&lt;br&gt;(User Table)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-220" y="270" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NaUyRQExV9r3qYRdrecA-32" value="Status message" style="html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="-370" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
